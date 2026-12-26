@@ -1,0 +1,10 @@
+Lumino, concept website
+Design, 3D and code (c) 2026 Shripaad Koduri. All rights reserved.
+
+You may look at this website and share the link to it. You may not copy, reuse, sell or publish its
+design, 3D model or code, in whole or in part, without written permission from Shripaad Koduri.
+
+Not covered by this note: the photographs, fonts and code libraries. They belong to their own makers and
+keep their own licences. They are listed at the bottom of the website and in README.md.
+
+Lumino is a concept brand. Nothing on the website is for sale.

@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<!--
+  Lumino, a concept website developed by Shripaad Koduri. Design, 3D and code (c) 2026 Shripaad Koduri. All rights reserved.
+  Please do not copy or reuse it without written permission. Photos, fonts and libraries belong to their own makers.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lumino One</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Lumino One. Capture your world with cinematic detail and natural color.">
+<meta name="author" content="Shripaad Koduri">
+<meta name="copyright" content="Design, 3D and code © 2026 Shripaad Koduri. All rights reserved.">
+<meta name="theme-color" content="#0d0c0c">
+<link rel="canonical" href="https://lumino-main.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lumino-main.vercel.app/">
+<meta property="og:site_name" content="Lumino One">
+<meta property="og:title" content="Lumino One">
+<meta property="og:description" content="Capture your world with cinematic detail and natural color. Concept website by Shripaad Koduri.">
+<meta property="og:image" content="https://lumino-main.vercel.app/img/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Lumino camera in orange leather on a dark rocky ledge.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/google-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script>
+// the moving version needs 3D graphics and a visitor who is happy with motion; everyone else gets the same page as still pictures
+(function(){try{var c=document.createElement('canvas');if(matchMedia('(prefers-reduced-motion: reduce)').matches||!c.getContext('webgl2'))return;document.documentElement.classList.add('film-on','motion')}catch(e){}})()
+</script>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="name" href="#top">LUMINO</a>
+  <a class="mark" href="#top" aria-label="Back to top"><svg viewBox="6 5 45 36.5" aria-hidden="true"><path fill-rule="evenodd" d="M28.7 40.2C29.1 39.9 29.0 39.6 27.7 38.3C26.6 37.2 23.9 34.0 22.7 32.5C21.8 31.3 21.0 29.5 20.6 27.6C20.5 26.9 20.3 25.9 20.1 25.4C20.0 24.8 19.7 23.5 19.5 22.4C18.7 18.8 18.4 18.6 16.1 19.3C12.4 20.3 9.0 23.6 7.6 27.4C6.9 29.2 7.1 32.6 7.8 34.2C9.1 36.9 13.0 40.1 15.5 40.4C16.8 40.6 28.5 40.4 28.7 40.2ZM45.6 40.1C47.1 39.4 48.9 36.9 49.4 35.1C50.1 32.4 48.1 28.9 45.5 28.2C44.5 28.0 29.9 28.0 28.2 28.2C27.4 28.4 26.7 28.4 25.6 28.4C24.2 28.4 24.0 28.4 23.8 28.5C23.2 28.9 23.6 29.8 24.6 30.7C25.2 31.2 25.4 31.5 25.7 32.1C26.3 34.0 29.3 38.6 30.5 39.4C31.7 40.4 32.0 40.4 39.7 40.4C45.0 40.4 45.0 40.4 45.6 40.1ZM27.1 26.3C27.8 26.0 28.2 25.5 29.0 24.4C29.2 23.9 30.4 22.3 31.4 20.7C34.7 15.9 35.2 14.8 34.9 11.5C34.6 7.7 33.2 6.2 30.1 6.4C27.0 6.6 24.2 8.8 22.0 12.5C21.2 13.9 20.5 15.0 19.8 15.9C19.1 16.8 19.1 17.4 19.8 17.9C20.3 18.2 20.5 18.9 21.3 21.9C22.4 26.3 22.4 26.3 24.1 26.5C25.4 26.6 26.5 26.6 27.1 26.3Z"/></svg></a>
+  <a class="pill" href="#reserve">Reserve</a>
+</header>
+
+<main id="top">
+
+  <section class="film" aria-label="The camera">
+    <div class="stage">
+
+      <div class="ledge"><img src="img/ledge.webp" width="2560" height="1371" alt="" fetchpriority="high"></div>
+      <div class="dusk"></div>
+      <div class="paper"></div>
+
+      <div class="props" aria-hidden="true">
+        <i class="at c card" style="--x:640;--y:348"></i>
+        <i class="at c ground" style="--x:765;--y:697"></i>
+        <i class="at c tape" style="--x:652;--y:78"></i>
+        <div class="at c pola p-sea" style="--x:953;--y:44"><img src="img/print_sea.webp" width="560" height="565" alt=""></div>
+        <div class="at c pola p-mist" style="--x:1006;--y:412"><img src="img/print_mist.webp" width="520" height="552" alt=""></div>
+        <i class="at c halo" style="--x:55;--y:118"></i>
+      </div>
+
+      <canvas class="gl" aria-hidden="true"></canvas>
+      <i class="veil" aria-hidden="true"></i>
+
+      <article class="shot one" data-n="1">
+        <img class="herocam" src="img/herocam.webp" width="1300" height="870" alt="Lumino One, a camera in orange leather and champagne metal, on a rock ledge">
+        <h1><span class="sr">Lumino</span><svg class="word" viewBox="0 0 790 196" aria-hidden="true"><path fill-rule="evenodd" d="M185.3 188.5C197.4 187.8 206.7 184.1 214.1 177.1C216.2 175.1 218.8 171.8 219.8 169.9C220.2 169.1 220.6 168.9 221.0 169.2C221.2 169.4 221.2 170.6 221.2 177.1C221.1 184.7 221.2 184.8 221.5 185.2C221.9 185.5 222.1 185.5 242.6 185.5C253.3 185.5 253.1 185.5 253.3 184.5C253.7 183.3 253.6 57.1 253.2 56.7C252.9 56.3 252.9 56.3 237.0 56.3C228.2 56.3 220.9 56.3 220.7 56.3C219.9 56.3 219.9 55.3 220.0 86.7C220.0 131.6 219.9 134.1 218.5 139.8C216.4 148.0 211.8 154.2 204.9 158.0C196.7 162.6 183.4 161.9 176.2 156.5C171.3 152.9 168.0 146.6 167.1 139.4C166.9 138.4 166.8 137.0 166.7 136.3C166.6 135.5 166.5 121.1 166.5 96.0C166.5 62.5 166.5 56.9 166.3 56.6C165.9 56.1 133.8 56.2 133.3 56.6C133.1 56.8 133.1 61.8 133.0 96.2C133.0 136.5 133.0 142.8 133.6 146.0C133.7 146.8 134.0 148.2 134.1 149.2C134.2 150.2 134.5 151.6 134.6 152.3C134.8 153.0 135.1 154.0 135.2 154.6C135.4 155.9 136.4 158.8 137.1 160.5C137.4 161.3 137.9 162.3 138.1 162.8C141.2 170.2 149.0 178.5 156.7 182.5C164.4 186.5 172.5 188.4 182.1 188.6C182.5 188.6 184.0 188.6 185.3 188.5ZM722.6 188.1C745.3 185.5 762.3 175.1 773.1 157.2C777.1 150.6 780.6 139.6 781.3 131.2C781.4 130.1 781.5 129.1 781.6 128.9C781.6 128.7 781.7 126.9 781.8 125.0C783.0 98.7 771.7 75.7 751.7 63.5C732.5 51.8 704.3 50.0 683.2 59.1C682.4 59.4 681.4 59.8 681.0 60.0C675.8 62.1 668.3 67.1 663.6 71.6C650.8 84.1 644.2 100.8 644.1 121.2C644.0 150.3 657.9 172.6 682.8 183.2C686.1 184.6 692.0 186.2 696.7 187.1C698.0 187.3 699.4 187.6 699.8 187.7C704.4 188.7 715.7 188.9 722.6 188.1ZM110.6 185.6C128.0 185.4 126.8 185.5 127.1 185.1C127.5 184.8 127.7 156.8 127.3 156.2C127.1 155.7 128.2 155.7 85.0 155.6C62.4 155.6 43.8 155.5 43.6 155.4C43.0 155.1 43.0 156.9 43.0 82.1C43.0 10.5 43.0 9.7 42.7 9.3C42.4 9.0 42.0 9.0 25.7 9.0C7.9 9.0 8.1 9.0 7.8 9.9C7.6 10.6 7.6 184.4 7.9 184.9C8.2 185.6 8.1 185.6 49.7 185.7C72.0 185.7 90.3 185.7 90.3 185.8C90.4 185.8 91.9 185.8 93.8 185.8C95.6 185.7 103.2 185.6 110.6 185.6ZM288.0 185.5C297.0 185.5 298.8 185.5 299.1 185.3C299.4 185.0 299.4 184.4 299.5 144.5C299.6 99.0 299.5 102.0 300.8 97.7C303.9 87.4 312.4 81.2 323.3 81.2C335.5 81.2 343.1 88.6 344.2 101.5C344.3 103.0 344.3 117.3 344.3 144.3C344.3 190.3 344.2 185.5 345.8 185.6C353.1 185.8 377.2 185.5 377.5 185.2C377.8 184.8 377.8 184.6 377.8 145.3C377.8 101.9 377.8 102.9 378.8 99.0C381.7 87.7 389.5 81.5 401.0 81.2C404.4 81.1 404.4 81.1 408.2 82.0C414.5 83.5 419.2 88.1 421.5 95.2C423.1 100.1 423.0 98.6 423.0 144.3C423.0 190.9 422.9 184.9 423.3 185.2C423.6 185.6 455.2 185.6 455.8 185.3C456.3 184.9 456.4 99.9 455.8 95.5C455.2 90.0 454.2 86.4 452.1 80.6C448.1 70.0 439.0 60.7 428.8 56.9C409.2 49.6 388.4 54.3 376.5 68.7C375.3 70.1 373.3 72.8 372.8 73.7C371.8 75.4 371.3 75.4 370.4 73.7C363.9 61.9 352.4 54.7 337.9 53.5C323.4 52.2 308.2 58.9 300.6 69.8C298.1 73.4 298.0 73.3 298.0 64.1C298.0 56.7 298.0 56.7 297.6 56.5C297.1 56.1 266.5 56.3 266.1 56.6C265.9 56.9 265.6 183.8 265.9 184.8C266.1 185.7 266.3 185.7 272.0 185.6C274.9 185.5 282.1 185.5 288.0 185.5ZM501.9 185.1C502.4 184.5 502.2 56.9 501.8 56.6C501.2 56.1 469.4 56.2 469.0 56.7C468.6 57.1 468.6 49.6 468.6 123.1C468.5 175.6 468.6 184.8 468.8 185.1C469.1 185.6 468.1 185.6 485.8 185.5C501.4 185.4 501.7 185.4 501.9 185.1ZM532.6 185.5C547.2 185.5 547.6 185.5 548.0 185.2C548.4 184.9 548.4 184.9 548.4 149.6C548.5 114.1 548.5 111.2 549.1 107.1C551.4 91.0 562.2 81.2 577.8 81.3C590.5 81.3 598.8 87.4 601.7 99.0C603.0 104.5 603.0 103.8 603.0 146.5C603.0 183.3 603.0 184.8 603.3 185.2C603.5 185.5 603.8 185.5 619.6 185.5C638.4 185.5 636.3 185.8 636.3 183.4C636.5 141.6 636.3 99.8 636.0 97.0C635.1 89.5 633.1 82.5 630.4 77.4C622.9 63.5 611.9 56.3 594.2 53.8C588.7 53.0 580.7 53.3 576.2 54.5C575.6 54.7 574.6 54.9 574.1 55.0C565.7 56.7 553.9 64.4 549.8 70.9C548.8 72.5 548.2 73.0 547.7 72.7C547.3 72.5 547.3 72.2 547.3 64.6C547.3 58.7 547.3 56.7 547.1 56.5C546.7 56.1 516.2 56.3 515.7 56.7C515.3 57.2 515.3 57.2 515.3 69.6C515.3 134.7 515.3 185.0 515.4 185.2C515.6 185.4 516.5 185.7 517.1 185.6C517.3 185.5 524.3 185.5 532.6 185.5ZM709.3 161.6C691.5 159.4 680.6 147.7 678.2 128.5C678.1 127.4 677.9 126.0 677.8 125.3C677.6 123.5 677.6 118.5 677.9 116.2C678.0 115.0 678.2 113.4 678.3 112.7C679.9 98.6 688.6 86.9 700.5 82.8C717.8 76.8 736.7 84.1 744.0 99.5C752.2 116.9 749.0 141.4 737.1 152.6C733.5 156.0 727.9 159.4 724.7 159.9C724.4 160.0 723.7 160.2 723.2 160.4C719.7 161.5 713.5 162.1 709.3 161.6ZM489.2 42.1C505.1 39.2 509.7 19.1 496.4 10.3C485.8 3.2 469.5 9.0 467.2 20.7C466.2 25.6 466.8 29.7 469.1 33.8C472.9 40.2 481.0 43.6 489.2 42.1Z"/></svg></h1>
+        <i class="tick" aria-hidden="true"></i>
+        <p class="small"><span>Professional Quality<br>in a Compact Form</span><span>Thoughtful Design for<br>Every Creative Journey.</span></p>
+        <p class="lead">Capture your world with<br>cinematic detail and<br>natural color.</p>
+      </article>
+
+      <article class="shot two" data-n="2">
+        <img class="still" data-src="img/still-2.webp" alt="Close-up of the dials, the shutter ring glowing amber">
+        <h2 class="at talk" style="--x:102;--y:134"><span class="l"><span>Half-press.</span></span><span class="l"><em>Amber means</em></span><span class="l"><em>sharp.</em></span><i class="bar"></i></h2>
+      </article>
+
+      <article class="shot three" data-n="3">
+        <img class="still" data-src="img/still-3.webp" alt="Close-up of the viewfinder, showing a mountain at sunset">
+        <h2 class="at talk" style="--x:107;--y:222"><span class="l"><em>The</em></span><span class="l"><em>Moment</em></span><span class="l"><em>Before</em></span><span class="l"><em>the Shot.</em></span><i class="bar"></i></h2>
+      </article>
+
+      <article class="shot four" data-n="4">
+        <img class="still" data-src="img/still-4.webp" alt="The camera floating in front of an orange leather card">
+        <div class="at c hand" style="--x:78;--y:522"><span class="l"><span>Compact</span></span><span class="l"><span>&middot; Premium</span></span><span class="l"><span>&middot; Creator Ready</span></span></div>
+        <svg class="at c draw arrow-a" style="--x:226;--y:676" viewBox="0 0 136 62" aria-hidden="true"><path d="M9 32C34 62 84 64 122 17"/><path d="M98 19 123 14 119 40"/></svg>
+        <h2 class="at c talk" style="--x:1130;--y:236"><span class="l"><span>Thoughtful</span></span><span class="l"><span>design for</span></span><span class="l"><span>every creative</span></span><span class="l"><span>journey.</span></span><i class="bar"></i></h2>
+      </article>
+
+      <article class="shot five" data-n="5">
+        <img class="still" data-src="img/still-5.webp" alt="Close-up of the grained orange leather and the metal edge above it">
+        <div class="at" style="--x:94;--y:124">
+          <h2 class="heavy"><span class="l"><span>CRAFTED</span></span><span class="l"><span>TO FEEL</span></span><span class="l"><span>REAL.</span></span></h2>
+          <p class="note"><span class="l"><span>A tactile, premium grip</span></span><span class="l"><span>that feels better</span></span><span class="l"><span>with every shoot.</span></span></p>
+          <i class="bar"></i>
+        </div>
+        <i class="at swatch" style="--x:371;--y:594" aria-hidden="true"></i>
+      </article>
+
+      <article class="shot six" data-n="6">
+        <img class="still" data-src="img/still-6.webp" alt="The rear screen, showing a hiker above layered mountains at dusk">
+        <h2 class="at c hand" style="--x:1350;--y:133"><span class="l"><span>See</span></span><span class="l"><span>what</span></span><span class="l"><span>you</span></span><span class="l"><span>create.</span></span></h2>
+        <svg class="at c draw arrow-b" style="--x:1368;--y:380" viewBox="0 0 96 120" aria-hidden="true"><path d="M82 6C88 52 66 92 14 106"/><path d="M27 88 11 107 35 111"/></svg>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="prints" aria-label="Prints">
+    <div class="hold">
+      <h2 class="giant"><span class="l"><span>Made to</span></span><span class="l"><span>be held.</span></span></h2>
+      <ul class="corners">
+        <li>Skin, sky and stone keep <br>their real color.</li>
+        <li>The 50 mm lens sees about <br>what your eyes see.</li>
+        <li>At f/1.4 the background melts <br>and the person stays.</li>
+        <li>Print one. Give it to <br>whoever was there.</li>
+      </ul>
+      <figure class="print"><img loading="lazy" src="img/big_boat.webp" width="1360" height="1020" alt="A fishing boat on the beach in warm evening light"><figcaption><span>last light</span><span>Lillie May</span></figcaption></figure>
+      <figure class="print"><img loading="lazy" src="img/big_street.webp" width="1360" height="1020" alt="A narrow old street leading to a white church with a red door"><figcaption><span>one red door</span><span>Maastricht</span></figcaption></figure>
+      <figure class="print"><img loading="lazy" src="img/big_portrait.webp" width="1360" height="1020" alt="A smiling man at sunset holding the Lumino camera to his eye"><figcaption><span>golden hour</span><span>my turn</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="light" aria-label="Photos in different light">
+    <div class="hold">
+      <figure class="full"><img class="cyclist" loading="lazy" src="img/full_bikes.webp" width="2400" height="1400" alt="Two people riding bicycles past a low orange sun"><figcaption><b>Low sun</b><span>Shoot straight into it. You get shapes, not glare.</span></figcaption></figure>
+      <figure class="full"><img loading="lazy" src="img/full_wood.webp" width="2400" height="1350" alt="A path of red leaves disappearing into a foggy forest"><figcaption><b>Morning fog</b><span>Open up to f/2.8 and let the path fade away.</span></figcaption></figure>
+      <figure class="full"><img class="boat" loading="lazy" src="img/full_lake.webp" width="2400" height="1350" alt="A red rowing boat on a still blue lake after sunset"><figcaption><b>Blue dusk</b><span>Ten minutes after sunset, still sharp by hand.</span></figcaption></figure>
+      <figure class="full"><img class="hikers" loading="lazy" src="img/full_dune.webp" width="2400" height="1400" alt="A group of hikers crossing an orange sand dune"><figcaption><b>Desert noon</b><span>Close down to f/11 and every ridge stays clear.</span></figcaption></figure>
+      <h2 class="any"><span class="l"><span>Any light</span></span></h2>
+      <div class="dial" aria-hidden="true"><svg viewBox="-500 -500 1000 1000"></svg></div>
+      <i class="needle" aria-hidden="true"></i>
+    </div>
+  </section>
+
+  <section class="finale" id="world">
+    <div class="board">
+      <div class="pola q1"><img loading="lazy" src="img/print_street.webp" width="568" height="640" alt="Printed photo: an old street"></div>
+      <div class="pola q3"><img loading="lazy" src="img/print_hiker.webp" width="488" height="492" alt="Printed photo: a hiker at sunset"></div>
+      <div class="pola q2"><img loading="lazy" src="img/print_balloons.webp" width="624" height="776" alt="Printed photo: hot-air balloons over rocky hills"></div>
+      <img class="set" loading="lazy" src="img/still-life.webp" width="2400" height="1121" alt="Lumino One standing on paper with a loose strip of film and a yellow film roll">
+      <div class="words">
+        <p class="logo"><svg viewBox="6 5 45 36.5" aria-hidden="true"><path fill-rule="evenodd" d="M28.7 40.2C29.1 39.9 29.0 39.6 27.7 38.3C26.6 37.2 23.9 34.0 22.7 32.5C21.8 31.3 21.0 29.5 20.6 27.6C20.5 26.9 20.3 25.9 20.1 25.4C20.0 24.8 19.7 23.5 19.5 22.4C18.7 18.8 18.4 18.6 16.1 19.3C12.4 20.3 9.0 23.6 7.6 27.4C6.9 29.2 7.1 32.6 7.8 34.2C9.1 36.9 13.0 40.1 15.5 40.4C16.8 40.6 28.5 40.4 28.7 40.2ZM45.6 40.1C47.1 39.4 48.9 36.9 49.4 35.1C50.1 32.4 48.1 28.9 45.5 28.2C44.5 28.0 29.9 28.0 28.2 28.2C27.4 28.4 26.7 28.4 25.6 28.4C24.2 28.4 24.0 28.4 23.8 28.5C23.2 28.9 23.6 29.8 24.6 30.7C25.2 31.2 25.4 31.5 25.7 32.1C26.3 34.0 29.3 38.6 30.5 39.4C31.7 40.4 32.0 40.4 39.7 40.4C45.0 40.4 45.0 40.4 45.6 40.1ZM27.1 26.3C27.8 26.0 28.2 25.5 29.0 24.4C29.2 23.9 30.4 22.3 31.4 20.7C34.7 15.9 35.2 14.8 34.9 11.5C34.6 7.7 33.2 6.2 30.1 6.4C27.0 6.6 24.2 8.8 22.0 12.5C21.2 13.9 20.5 15.0 19.8 15.9C19.1 16.8 19.1 17.4 19.8 17.9C20.3 18.2 20.5 18.9 21.3 21.9C22.4 26.3 22.4 26.3 24.1 26.5C25.4 26.6 26.5 26.6 27.1 26.3Z"/></svg>LUMINO</p>
+        <h2 class="heavy lean"><span class="l"><span>CAPTURE</span></span><span class="l"><span>YOUR WORLD.</span></span></h2>
+        <p class="tag">&ndash;A NEW GENERATION CAMERA</p>
+        <a class="pill dark" href="#reserve">Reserve <svg viewBox="0 0 24 16" aria-hidden="true"><path d="M1 8h21M15 1.500 22 8l-7 6.500"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="reserve">
+  <form novalidate>
+    <label for="email">Reserve yours</label>
+    <div><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required><button class="pill dark" type="submit">Reserve</button></div>
+    <p role="status" aria-live="polite">We write once, when it is ready.</p>
+  </form>
+  <dl>
+    <div><dt>In the box</dt><dd>Lumino One<br>50 mm f/1.4 lens<br>Leather strap</dd></div>
+    <div><dt>Contact</dt><dd>shripaad17@gmail.com</dd></div>
+    <div><dt>Made by</dt><dd>Design, 3D and code<br>Shripaad Koduri</dd></div>
+  </dl>
+  <p class="fine">Lumino is a concept brand, so nothing is for sale. Photos, cropped: Radu Galan, the5heepdev, Manuel Arslanyan, William Beckwith, Artem Kavalerov (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="license noopener" target="_blank">CC BY-SA 4.0</a>).</p>
+  <p class="own"><span>Concept website developed by <b>Shripaad Koduri</b>, <a href="tel:+917893155092">+91 78931 55092</a></span><span>Design, 3D and code © 2026 Shripaad Koduri. All rights reserved.</span></p>
+</footer>
+
+<script src="vendor/lenis.min.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
