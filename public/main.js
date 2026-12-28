@@ -13,7 +13,7 @@ const prints = $('.prints'), cards = $$('.print'), light = $('.light'), full = $
 
 /* ---------- smooth scrolling, links, form ---------- */
 let lenis = null;
-if (moving) lenis = new window.Lenis({ duration: 1.15, easing: t => 1 - Math.pow(1 - t, 3.2), smoothWheel: true });
+if (moving) lenis = new window.Lenis({ respectReducedMotion: false, duration: 1.15, easing: t => 1 - Math.pow(1 - t, 3.2), smoothWheel: true });
 const fade = document.createElement('i'); fade.className = 'fade'; fade.setAttribute('aria-hidden', 'true'); document.body.append(fade);
 $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
   const el = $(a.getAttribute('href')); if (!el) return; e.preventDefault();

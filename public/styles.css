@@ -297,4 +297,3 @@ html:not(.motion) .dial,html:not(.motion) .needle{display:none}
 @media(max-aspect-ratio:23/20) and (min-width:640px){footer dl{grid-template-columns:repeat(3,auto)}footer,form p{font-size:17px}.fine{font-size:15px}}
 /* phones on their side */
 @media(max-height:520px) and (min-aspect-ratio:23/20){.one .word{width:36vw;top:60px}.small span+span{display:none}.lead{font-size:max(16px,2.300vw)}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
