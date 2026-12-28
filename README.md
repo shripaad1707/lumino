@@ -17,6 +17,7 @@ To try it on your computer, open a terminal in `public/` and run `npx serve`.
 | `styles.css` | sizes, colours, positions |
 | `camera.js` | materials and light of the 3D camera |
 | `leather.js` | the leather grain |
+| `reel.js`, `film/` | the same camera film as finished pictures, for computers whose browser has no 3D graphics. Draw them again with `python tools/film.py` after changing the camera or its shots |
 | `img/share.jpg` | the picture shown when someone shares the link |
 | `img/` | photos: replace a file with one of the same name |
 

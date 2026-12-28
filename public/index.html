@@ -28,8 +28,8 @@
 <link rel="preload" href="fonts/google-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 <script>
-// everyone gets the moving version, also when the computer's own animations are switched off (many Windows machines have that for speed)
-(function(){try{var c=document.createElement('canvas');if(!c.getContext('webgl2'))return;document.documentElement.classList.add('film-on','motion')}catch(e){}})()
+// everyone gets the moving version: also when a computer's own animations are switched off (many Windows machines have that for speed), and without 3D graphics (main.js then plays the film from pictures)
+document.documentElement.classList.add('film-on','motion')
 </script>
 <script type="importmap">{"imports":{"three":"./vendor/three/three.module.js"}}</script>
 </head>
